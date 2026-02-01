@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio Digital - Matemática</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- PORTADA -->
+    <div id="portada" class="portada">
+        <div class="particles"></div>
+        <div class="portada-content">
+            <div class="logo-container">
+                <div class="math-symbols">∫ ∑ π ∞</div>
+            </div>
+            
+            <h1 class="main-title">
+                <span class="title-line">PORTAFOLIO</span>
+                <span class="title-line gradient-text">MATEMÁTICA</span>
+            </h1>
+            
+            <div class="subtitle">Cálculo Integral • 2025-2026</div>
+            
+            <div class="info-estudiante">
+                <div class="info-header">
+                    <div class="icon-badge">👤</div>
+                    <h3>Henry Jesús Montenegro Alvarez</h3>
+                </div>
+                
+                <div class="info-grid">
+                    <div class="info-item">
+                        <div class="info-icon">🎓</div>
+                        <div class="info-text">
+                            <strong>Institución</strong>
+                            <span>Universidad Central del Ecuador</span>
+                        </div>
+                    </div>
+                    
+                    <div class="info-item">
+                        <div class="info-icon">📚</div>
+                        <div class="info-text">
+                            <strong>Facultad</strong>
+                            <span>Filosofía, Letras y Ciencias de la Educación</span>
+                        </div>
+                    </div>
+                    
+                    <div class="info-item">
+                        <div class="info-icon">📊</div>
+                        <div class="info-text">
+                            <strong>Semestre</strong>
+                            <span>Tercero "A"</span>
+                        </div>
+                    </div>
+                    
+                    <div class="info-item">
+                        <div class="info-icon">👨‍🏫</div>
+                        <div class="info-text">
+                            <strong>Docente</strong>
+                            <span>Msc. Diego Tipan</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <button class="btn-ingresar" onclick="scrollToContent()">
+                Explorar Portafolio
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M12 5V19M12 19L19 12M12 19L5 12"/>
+                </svg>
+            </button>
+            
+            <div class="scroll-indicator">
+                <div class="mouse">
+                    <div class="wheel"></div>
+                </div>
+                <div class="scroll-text">Scroll</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- SECCIÓN DE TRABAJOS Y EJERCICIOS -->
+    <div id="portafolio" class="content-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>📁 Mi Trabajo Académico</h2>
+                <p>Accede a todos los recursos del curso</p>
+            </div>
+
+            <!-- CARDS PRINCIPALES -->
+            <div class="professional-cards-grid">
+                
+                <!-- CARD 1: PORTAFOLIO -->
+                <div class="pro-card card-portfolio">
+                    <div class="pro-card-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                            <polyline points="14 2 14 8 20 8"/>
+                        </svg>
+                    </div>
+                    <h3 class="pro-card-title">Portafolio de Trabajos</h3>
+                    <p class="pro-card-count">115 trabajos</p>
+                    <p class="pro-card-description">Trabajos individuales y grupales del semestre</p>
+                    <button class="pro-card-btn" onclick="abrirCarrusel('portfolio')">
+                        <span>Ver Trabajos</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7"/>
+                        </svg>
+                    </button>
+                </div>
+
+                <!-- CARD 2: EJERCICIOS -->
+                <div class="pro-card card-exercises">
+                    <div class="pro-card-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/>
+                            <path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"/>
+                        </svg>
+                    </div>
+                    <h3 class="pro-card-title">Materia y Ejercicios de Clase</h3>
+                    <p class="pro-card-count">47 unidades</p>
+                    <p class="pro-card-description">Ejercicios resueltos en clase y materia</p>
+                    <button class="pro-card-btn" onclick="abrirCarrusel('exercises')">
+                        <span>Ver Ejercicios</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7"/>
+                        </svg>
+                    </button>
+                </div>
+
+                <!-- CARD 3: DIAPOSITIVAS -->
+                <div class="pro-card card-slides">
+                    <div class="pro-card-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="2" y="3" width="20" height="14" rx="2" ry="2"/>
+                            <line x1="8" y1="21" x2="16" y2="21"/>
+                            <line x1="12" y1="17" x2="12" y2="21"/>
+                        </svg>
+                    </div>
+                    <h3 class="pro-card-title">Diapositivas de las Unidades</h3>
+                    <p class="pro-card-count">44 unidades</p>
+                    <p class="pro-card-description">Material entregado por el Docente</p>
+                    <button class="pro-card-btn" onclick="abrirCarrusel('slides')">
+                        <span>Ver Diapositivas</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7"/>
+                        </svg>
+                    </button>
+                </div>
+
+                <!-- CARD 4: EVALUACIONES -->
+                <div class="pro-card card-tests">
+                    <div class="pro-card-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                            <polyline points="14 2 14 8 20 8"/>
+                            <line x1="16" y1="13" x2="8" y2="13"/>
+                            <line x1="16" y1="17" x2="8" y2="17"/>
+                            <polyline points="10 9 9 9 8 9"/>
+                        </svg>
+                    </div>
+                    <h3 class="pro-card-title">Evaluaciones y Pruebas</h3>
+                    <p class="pro-card-count">16 unidades</p>
+                    <p class="pro-card-description">Pruebas y evaluaciones realizadas en la plataforma</p>
+                    <button class="pro-card-btn" onclick="abrirCarrusel('tests')">
+                        <span>Ver Evaluaciones</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7"/>
+                        </svg>
+                    </button>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- MATERIA - DISEÑO MODERNO SIN ACORDEÓN -->
+    <div id="materia" class="content-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>📚 Contenido de la Materia</h2>
+                <p>Unidades, temas y videos de apoyo</p>
+            </div>
+
+            <!-- UNIDAD 1 -->
+            <div class="unidad-moderna">
+                <div class="unidad-header-moderna">
+                    <div class="unidad-numero">01</div>
+                    <div class="unidad-titulo">
+                        <h2>Integral Indefinida</h2>
+                        <p>Fundamentos y propiedades básicas</p>
+                    </div>
+                </div>
+
+                <div class="unidad-contenido-moderna">
+                    <div class="temas-section">
+                        <h3>📋 Contenidos Tratados</h3>
+                        <div class="temas-grid">
+                            <div class="tema-card">
+                                <span class="tema-number">1.1</span>
+                                <p>Antiderivada o primitiva de una función, propiedades</p>
+                            </div>
+                            <div class="tema-card">
+                                <span class="tema-number">1.2</span>
+                                <p>Integrales indefinidas de funciones polinómicas, teoremas</p>
+                            </div>
+                            <div class="tema-card">
+                                <span class="tema-number">1.3</span>
+                                <p>Integrales indefinidas trascendentales, teoremas</p>
+                            </div>
+                            <div class="tema-card">
+                                <span class="tema-number">1.4</span>
+                                <p>Integrales indefinidas inversas e hiperbólicas, teoremas</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="videos-section">
+                        <h3>🎥 Videos de Apoyo</h3>
+                        <div class="videos-grid-moderna">
+                            <div class="video-card-moderna">
+                                <div class="video-thumbnail" onclick="verVideo('b_ve-mmsAbQ', 'La antiderivada o integral de una función')">
+                                    <img src="https://img.youtube.com/vi/b_ve-mmsAbQ/maxresdefault.jpg" alt="Video 1">
+                                    <div class="play-overlay">▶</div>
+                                </div>
+                                <div class="video-info">
+                                    <h4>La antiderivada o integral de una función</h4>
+                                    <button onclick="verVideo('b_ve-mmsAbQ', 'La antiderivada o integral de una función')" class="btn-watch">Ver Video</button>
+                                </div>
+                            </div>
+
+                            <div class="video-card-moderna">
+                                <div class="video-thumbnail" onclick="verVideo('YH15lQvcEJw', 'Introducción - Indefinidas - Cálculo Integral')">
+                                    <img src="https://img.youtube.com/vi/YH15lQvcEJw/maxresdefault.jpg" alt="Video 2">
+                                    <div class="play-overlay">▶</div>
+                                </div>
+                                <div class="video-info">
+                                    <h4>Introducción - Indefinidas - Cálculo Integral</h4>
+                                    <button onclick="verVideo('YH15lQvcEJw', 'Introducción - Indefinidas - Cálculo Integral')" class="btn-watch">Ver Video</button>
+                                </div>
+                            </div>
+
+                            <div class="video-card-moderna">
+                                <div class="video-thumbnail" onclick="verVideo('FaYJ9gZ-sD0', 'Introducción a las integrales de Funciones Trascendentales')">
+                                    <img src="https://img.youtube.com/vi/FaYJ9gZ-sD0/maxresdefault.jpg" alt="Video 3">
+                                    <div class="play-overlay">▶</div>
+                                </div>
+                                <div class="video-info">
+                                    <h4>Integrales de Funciones Trascendentales</h4>
+                                    <button onclick="verVideo('FaYJ9gZ-sD0', 'Introducción a las integrales de Funciones Trascendentales')" class="btn-watch">Ver Video</button>
+                                </div>
+                            </div>
+
+                            <div class="video-card-moderna">
+                                <div class="video-thumbnail" onclick="verVideo('ID7Thyr9lEc', 'Derivadas e integrales trigonométricas hiperbólicas')">
+                                    <img src="https://img.youtube.com/vi/ID7Thyr9lEc/maxresdefault.jpg" alt="Video 4">
+                                    <div class="play-overlay">▶</div>
+                                </div>
+                                <div class="video-info">
+                                    <h4>Derivadas e integrales trigonométricas hiperbólicas</h4>
+                                    <button onclick="verVideo('ID7Thyr9lEc', 'Derivadas e integrales trigonométricas hiperbólicas')" class="btn-watch">Ver Video</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- UNIDAD 2 -->
+            <div class="unidad-moderna">
+                <div class="unidad-header-moderna">
+                    <div class="unidad-numero">02</div>
+                    <div class="unidad-titulo">
+                        <h2>Métodos de Integración</h2>
+                        <p>Técnicas avanzadas de integración</p>
+                    </div>
+                </div>
+
+                <div class="unidad-contenido-moderna">
+                    <div class="temas-section">
+                        <h3>📋 Contenidos Tratados</h3>
+                        <div class="temas-grid">
+                            <div class="tema-card">
+                                <span class="tema-number">2.1</span>
+                                <p>Integración por el método de la sustitución</p>
+                            </div>
+                            <div class="tema-card">
+                                <span class="tema-number">2.2</span>
+                                <p>Integración por sustituciones trigonométricas</p>
+                            </div>
+                            <div class="tema-card">
+                                <span class="tema-number">2.3</span>
+                                <p>Integración por partes</p>
+                            </div>
+                            <div class="tema-card">
+                                <span class="tema-number">2.4</span>
+                                <p>Integración de funciones racionales</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="videos-section">
+                        <h3>🎥 Videos de Apoyo</h3>
+                        <div class="videos-grid-moderna">
+                            <div class="video-card-moderna">
+                                <div class="video-thumbnail" onclick="verVideo('UZyG4jCBMgU', 'Integración por sustitución - Introducción')">
+                                    <img src="https://img.youtube.com/vi/UZyG4jCBMgU/maxresdefault.jpg" alt="Video">
+                                    <div class="play-overlay">▶</div>
+                                </div>
+                                <div class="video-info">
+                                    <h4>Integración por sustitución - Introducción</h4>
+                                    <button onclick="verVideo('UZyG4jCBMgU', 'Integración por sustitución - Introducción')" class="btn-watch">Ver Video</button>
+                                </div>
+                            </div>
+
+                            <div class="video-card-moderna">
+                                <div class="video-thumbnail" onclick="verVideo('RM6_xi9AKV8', 'Integrales por sustitución trigonométrica')">
+                                    <img src="https://img.youtube.com/vi/RM6_xi9AKV8/maxresdefault.jpg" alt="Video">
+                                    <div class="play-overlay">▶</div>
+                                </div>
+                                <div class="video-info">
+                                    <h4>Integrales por sustitución trigonométrica</h4>
+                                    <button onclick="verVideo('RM6_xi9AKV8', 'Integrales por sustitución trigonométrica')" class="btn-watch">Ver Video</button>
+                                </div>
+                            </div>
+
+                            <div class="video-card-moderna">
+                                <div class="video-thumbnail" onclick="verVideo('93kW5colCAU', 'Integración por partes - Introducción')">
+                                    <img src="https://img.youtube.com/vi/93kW5colCAU/maxresdefault.jpg" alt="Video">
+                                    <div class="play-overlay">▶</div>
+                                </div>
+                                <div class="video-info">
+                                    <h4>Integración por partes - Introducción</h4>
+                                    <button onclick="verVideo('93kW5colCAU', 'Integración por partes - Introducción')" class="btn-watch">Ver Video</button>
+                                </div>
+                            </div>
+
+                            <div class="video-card-moderna">
+                                <div class="video-thumbnail" onclick="verVideo('zStvluWWejc', 'Método de Integración de Funciones Racionales')">
+                                    <img src="https://img.youtube.com/vi/zStvluWWejc/maxresdefault.jpg" alt="Video">
+                                    <div class="play-overlay">▶</div>
+                                </div>
+                                <div class="video-info">
+                                    <h4>Integración de Funciones Racionales</h4>
+                                    <button onclick="verVideo('zStvluWWejc', 'Método de Integración de Funciones Racionales')" class="btn-watch">Ver Video</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- UNIDAD 3 -->
+            <div class="unidad-moderna">
+                <div class="unidad-header-moderna">
+                    <div class="unidad-numero">03</div>
+                    <div class="unidad-titulo">
+                        <h2>Integrales Definidas</h2>
+                        <p>Aplicaciones y teoremas fundamentales</p>
+                    </div>
+                </div>
+
+                <div class="unidad-contenido-moderna">
+                    <div class="temas-section">
+                        <h3>📋 Contenidos Tratados</h3>
+                        <div class="temas-grid">
+                            <div class="tema-card">
+                                <span class="tema-number">3.1</span>
+                                <p>Definición de integral definida, propiedades</p>
+                            </div>
+                            <div class="tema-card">
+                                <span class="tema-number">3.2</span>
+                                <p>Teorema del valor medio y teorema fundamental del cálculo</p>
+                            </div>
+                            <div class="tema-card">
+                                <span class="tema-number">3.3</span>
+                                <p>Área entre curvas</p>
+                            </div>
+                            <div class="tema-card">
+                                <span class="tema-number">3.4</span>
+                                <p>Volúmenes de sólidos de revolución</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="videos-section">
+                        <h3>🎥 Videos de Apoyo</h3>
+                        <div class="videos-grid-moderna">
+                            <div class="video-card-moderna">
+                                <div class="video-thumbnail" onclick="verVideo('TocqVkBzDrA', 'Integrales definidas - Introducción')">
+                                    <img src="https://img.youtube.com/vi/TocqVkBzDrA/maxresdefault.jpg" alt="Video">
+                                    <div class="play-overlay">▶</div>
+                                </div>
+                                <div class="video-info">
+                                    <h4>Integrales definidas - Introducción</h4>
+                                    <button onclick="verVideo('TocqVkBzDrA', 'Integrales definidas - Introducción')" class="btn-watch">Ver Video</button>
+                                </div>
+                            </div>
+
+                            <div class="video-card-moderna">
+                                <div class="video-thumbnail" onclick="verVideo('3JnjuJhUxjQ', 'Teorema del valor medio para integrales')">
+                                    <img src="https://img.youtube.com/vi/3JnjuJhUxjQ/maxresdefault.jpg" alt="Video">
+                                    <div class="play-overlay">▶</div>
+                                </div>
+                                <div class="video-info">
+                                    <h4>Teorema del valor medio para integrales</h4>
+                                    <button onclick="verVideo('3JnjuJhUxjQ', 'Teorema del valor medio para integrales')" class="btn-watch">Ver Video</button>
+                                </div>
+                            </div>
+
+                            <div class="video-card-moderna">
+                                <div class="video-thumbnail" onclick="verVideo('hZ1n4-Cpn74', 'Área entre curvas')">
+                                    <img src="https://img.youtube.com/vi/hZ1n4-Cpn74/maxresdefault.jpg" alt="Video">
+                                    <div class="play-overlay">▶</div>
+                                </div>
+                                <div class="video-info">
+                                    <h4>Área entre curvas</h4>
+                                    <button onclick="verVideo('hZ1n4-Cpn74', 'Área entre curvas')" class="btn-watch">Ver Video</button>
+                                </div>
+                            </div>
+
+                            <div class="video-card-moderna">
+                                <div class="video-thumbnail" onclick="verVideo('QyIWrbnTVM4', 'Volumen de sólidos de revolución')">
+                                    <img src="https://img.youtube.com/vi/QyIWrbnTVM4/maxresdefault.jpg" alt="Video">
+                                    <div class="play-overlay">▶</div>
+                                </div>
+                                <div class="video-info">
+                                    <h4>Volumen de sólidos de revolución</h4>
+                                    <button onclick="verVideo('QyIWrbnTVM4', 'Volumen de sólidos de revolución')" class="btn-watch">Ver Video</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- UNIDAD 4 -->
+            <div class="unidad-moderna">
+                <div class="unidad-header-moderna">
+                    <div class="unidad-numero">04</div>
+                    <div class="unidad-titulo">
+                        <h2>Aplicaciones de la Integral Definida</h2>
+                        <p>Aplicaciones prácticas y físicas</p>
+                    </div>
+                </div>
+
+                <div class="unidad-contenido-moderna">
+                    <div class="temas-section">
+                        <h3>📋 Contenidos Tratados</h3>
+                        <div class="temas-grid">
+                            <div class="tema-card">
+                                <span class="tema-number">4.1</span>
+                                <p>Longitud de arco de una función</p>
+                            </div>
+                            <div class="tema-card">
+                                <span class="tema-number">4.2</span>
+                                <p>Centro de masa de una barra</p>
+                            </div>
+                            <div class="tema-card">
+                                <span class="tema-number">4.3</span>
+                                <p>Centro de masa de una lámina y centroide de una región plana</p>
+                            </div>
+                            <div class="tema-card">
+                                <span class="tema-number">4.4</span>
+                                <p>Trabajo</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="videos-section">
+                        <h3>🎥 Videos de Apoyo</h3>
+                        <div class="videos-grid-moderna">
+                            <div class="video-card-moderna">
+                                <div class="video-thumbnail" onclick="verVideo('Fg9C0cckeek', 'Longitud de arco de una función')">
+                                    <img src="https://img.youtube.com/vi/Fg9C0cckeek/maxresdefault.jpg" alt="Video">
+                                    <div class="play-overlay">▶</div>
+                                </div>
+                                <div class="video-info">
+                                    <h4>Longitud de arco de una función</h4>
+                                    <button onclick="verVideo('Fg9C0cckeek', 'Longitud de arco de una función')" class="btn-watch">Ver Video</button>
+                                </div>
+                            </div>
+
+                            <div class="video-card-moderna">
+                                <div class="video-thumbnail" onclick="verVideo('mUyLFaODHkE', 'Centro de masas de una barra uniforme')">
+                                    <img src="https://img.youtube.com/vi/mUyLFaODHkE/maxresdefault.jpg" alt="Video">
+                                    <div class="play-overlay">▶</div>
+                                </div>
+                                <div class="video-info">
+                                    <h4>Centro de masas de una barra uniforme</h4>
+                                    <button onclick="verVideo('mUyLFaODHkE', 'Centro de masas de una barra uniforme')" class="btn-watch">Ver Video</button>
+                                </div>
+                            </div>
+
+                            <div class="video-card-moderna">
+                                <div class="video-thumbnail" onclick="verVideo('m25dbmu_Eiw', 'Centro de Masa usando integrales')">
+                                    <img src="https://img.youtube.com/vi/m25dbmu_Eiw/maxresdefault.jpg" alt="Video">
+                                    <div class="play-overlay">▶</div>
+                                </div>
+                                <div class="video-info">
+                                    <h4>Centro de Masa (Centroide) usando integrales</h4>
+                                    <button onclick="verVideo('m25dbmu_Eiw', 'Centro de Masa usando integrales')" class="btn-watch">Ver Video</button>
+                                </div>
+                            </div>
+                            <div class="video-card-moderna">
+                                <div class="video-thumbnail" onclick="verVideo('uCM0knFul-g', 'Concepto de TRABAJO, fórmula y ejemplos')">
+                                    <img src="https://img.youtube.com/vi/uCM0knFul-g/maxresdefault.jpg" alt="Video">
+                                    <div class="play-overlay">▶</div>
+                                </div>
+                                <div class="video-info">
+                                    <h4>FÍSICA: Concepto de TRABAJO, fórmula y ejemplos</h4>
+                                    <button onclick="verVideo('uCM0knFul-g', 'Concepto de TRABAJO, fórmula y ejemplos')" class="btn-watch">Ver Video</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL CARRUSEL -->
+    <div id="carouselModal">
+        <div class="carousel-modal-content">
+            <!-- HEADER -->
+            <div class="carousel-modal-header">
+                <div class="carousel-left">
+                    <span class="carousel-title" id="carouselTitle">📁 Portafolio</span>
+                </div>
+
+                <div class="carousel-close" onclick="cerrarCarruselModal()">✕</div>
+
+                <button class="carousel-btn prev" onclick="moveCarouselModal(-1)">❮</button>
+
+                <div class="carousel-indicator">
+                    <span id="carousel-current">1</span> / <span id="carousel-total">4</span>
+                </div>
+
+                <button class="carousel-btn next" onclick="moveCarouselModal(1)">❯</button>
+            </div>
+
+            <!-- BODY FULLSCREEN -->
+            <div class="carousel-modal-body">
+                <div id="carousel-modal-track"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL PARA VER PDFs - PANTALLA COMPLETA CON HEADER -->
+    <div id="pdfModal" class="modal">
+        <div class="modal-content-pdf">
+            <div class="modal-header">
+                <h3 id="pdfTitle">Documento</h3>
+                <button class="modal-close" onclick="cerrarModal()">&times;</button>
+            </div>
+            <div class="modal-body-pdf">
+                <iframe id="pdfViewer" src="" frameborder="0"></iframe>
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL PARA VER VIDEOS -->
+    <div id="videoModal" class="modal">
+        <div class="modal-content-video">
+            <div class="modal-header">
+                <h3 id="videoTitle"></h3>
+                <button class="modal-close" onclick="cerrarModalVideo()">&times;</button>
+            </div>
+            <div class="modal-body-video">
+                <iframe id="videoPlayer" src="" frameborder="0" allowfullscreen></iframe>
+            </div>
+        </div>
+    </div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
